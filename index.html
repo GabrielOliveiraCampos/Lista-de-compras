@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=IBM+Plex+Mono&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css">
+    <title>Quicklist — Lista de compras</title>
+  </head>
+  <body>
+    <main>
+      <header class="app-header">
+        <h1>Quicklist 🛒</h1>
+        <p>Gerencie a lista de compras da semana</p>
+      </header>
+
+      <form aria-label="Adicionar item">
+        <label for="item">Novo item</label>
+        <input
+          type="text"
+          id="item"
+          name="item"
+          placeholder="Ex.: Arroz 5kg"
+          maxlength="50"
+          required
+        />
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <section class="list" aria-live="polite">
+        <ul id="list"></ul>
+        <p id="empty" class="empty">Sua lista está vazia.</p>
+      </section>
+
+      <footer id="feedback" class="toast" role="status" aria-live="polite"></footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
